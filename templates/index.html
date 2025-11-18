@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Performance Predictor</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 40px; background: #f5f5f5; }
+        .container { max-width: 600px; margin: 0 auto; background: white; padding: 30px; border-radius: 10px; }
+        .form-group { margin: 15px 0; }
+        label { display: inline-block; width: 200px; font-weight: bold; }
+        input, select { padding: 8px; width: 250px; border: 1px solid #ddd; border-radius: 5px; }
+        button { padding: 12px 30px; background: #2E8B57; color: white; border: none; cursor: pointer; border-radius: 5px; }
+        h1 { color: #2E8B57; text-align: center; }
+        .nav { text-align: center; margin-top: 20px; }
+        .nav a { margin: 0 10px; color: #2E8B57; text-decoration: none; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🎓 Student Performance Predictor</h1>
+        <form action="/predict" method="post">
+            <div class="form-group">
+                <label>Age:</label>
+                <input type="number" name="age" min="18" max="30" required>
+            </div>
+            <div class="form-group">
+                <label>Education Level:</label>
+                <select name="education_level" required>
+                    <option value="Intermediate">Intermediate</option>
+                    <option value="Bachelors">Bachelors</option>
+                    <option value="Masters">Masters</option>
+                    <option value="PhD">PhD</option>
+                    <option value="Diploma">Diploma</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label>University:</label>
+                <select name="university" required>
+                    <option value="NUST">NUST</option>
+                    <option value="LUMS">LUMS</option>
+                    <option value="UET">UET</option>
+                    <option value="PU">PU</option>
+                    <option value="FAST">FAST</option>
+                    <option value="COMSATS">COMSATS</option>
+                    <option value="IBA">IBA</option>
+                    <option value="Other">Other</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label>Field of Study:</label>
+                <select name="field_of_study" required>
+                    <option value="Computer Science">Computer Science</option>
+                    <option value="Engineering">Engineering</option>
+                    <option value="Business">Business</option>
+                    <option value="Medical">Medical</option>
+                    <option value="Arts">Arts</option>
+                    <option value="Social Sciences">Social Sciences</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label>City:</label>
+                <select name="city" required>
+                    <option value="Lahore">Lahore</option>
+                    <option value="Karachi">Karachi</option>
+                    <option value="Islamabad">Islamabad</option>
+                    <option value="Rawalpindi">Rawalpindi</option>
+                    <option value="Faisalabad">Faisalabad</option>
+                    <option value="Peshawar">Peshawar</option>
+                    <option value="Quetta">Quetta</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label>Part Time Job:</label>
+                <select name="part_time_job" required>
+                    <option value="Yes">Yes</option>
+                    <option value="No">No</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label>Family Income:</label>
+                <select name="family_income" required>
+                    <option value="<50K PKR"><50K PKR</option>
+                    <option value="50K-100K PKR">50K-100K PKR</option>
+                    <option value="100K-200K PKR">100K-200K PKR</option>
+                    <option value=">200K PKR">>200K PKR</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label>Study Hours/Week:</label>
+                <input type="number" name="study_hours" min="10" max="50" required>
+            </div>
+            <div class="form-group">
+                <label>CGPA:</label>
+                <input type="number" name="cgpa" min="2.0" max="4.0" step="0.01" required>
+            </div>
+            <div class="form-group">
+                <label>Hostel Student:</label>
+                <select name="hostel" required>
+                    <option value="Yes">Yes</option>
+                    <option value="No">No</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label>Scholarship:</label>
+                <select name="scholarship" required>
+                    <option value="Yes">Yes</option>
+                    <option value="No">No</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label>Extracurricular:</label>
+                <select name="extracurricular" required>
+                    <option value="High">High</option>
+                    <option value="Medium">Medium</option>
+                    <option value="Low">Low</option>
+                </select>
+            </div>
+            <div style="text-align: center;">
+                <button type="submit">Predict Academic Performance</button>
+            </div>
+        </form>
+        
+        <div class="nav">
+    <a href="/metrics" class="btn">View Metrics</a>
+    <a href="/graph" class="btn">View Graph</a>
+        </div>
+    </div>
+</body>
+</html>

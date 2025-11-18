@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Accuracy Graph</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 40px; background: #f5f5f5; text-align: center; }
+        .container { max-width: 800px; margin: 0 auto; background: white; padding: 30px; border-radius: 10px; }
+        h1 { color: #2E8B57; }
+        img { 
+            max-width: 100%; 
+            height: auto; 
+            border: 1px solid #ddd; 
+            border-radius: 5px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            margin: 20px 0;
+        }
+        .nav { margin-top: 30px; }
+        .btn { 
+            display: inline-block; 
+            padding: 12px 25px; 
+            background: #2E8B57; 
+            color: white; 
+            text-decoration: none; 
+            border-radius: 8px; 
+            margin: 10px;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            border: none;
+            cursor: pointer;
+        }
+        .btn:hover {
+            background: #256f47;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>📈 Accuracy Graph</h1>
+        <img src="{{ url_for('static', filename=img) }}" alt="Model Accuracy Graph">
+        <div class="nav">
+            <a href="/" class="btn">Back to Home</a>
+            <a href="/metrics" class="btn">View Metrics</a>
+        </div>
+    </div>
+</body>
+</html>
